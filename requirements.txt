@@ -1,0 +1,31 @@
+# Core Dependencies
+google-generativeai>=0.3.0
+python-dotenv>=1.0.0
+
+# Agent Development Kit (choose based on your preference)
+# Uncomment the one you'll use:
+# google-genai>=0.1.0  # For Gemini ADK
+# langchain>=0.1.0     # Alternative: LangChain
+# autogen>=0.2.0       # Alternative: AutoGen
+
+# Optional: Additional Tools
+# requests>=2.31.0           # For HTTP requests
+# beautifulsoup4>=4.12.0     # For web scraping
+# pandas>=2.0.0              # For data manipulation
+# numpy>=1.24.0              # For numerical operations
+
+# Optional: Memory & Storage
+# chromadb>=0.4.0            # For vector storage
+# redis>=5.0.0               # For session management
+
+# Optional: Observability
+# opentelemetry-api>=1.20.0  # For tracing
+# opentelemetry-sdk>=1.20.0  # For tracing
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Code Quality
+black>=23.0.0
+flake8>=6.0.0

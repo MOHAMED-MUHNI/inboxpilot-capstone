@@ -1,0 +1,51 @@
+Timestamp,Email_ID,From,Subject,Category,Urgency,Summary,Entities,Suggested_Reply
+2025-11-15T10:42:48.772889,email_001,customer@example.com,"URGENT: Order #12345 not received",Support,High,"Customer reports order #12345 not received after 3 weeks, frustrated","Order ID: 12345, Duration: 3 weeks","Dear Customer,
+
+I sincerely apologize for the delay with your order #12345. This is not the experience we want for our customers. Let me investigate this immediately and get back to you within 2 hours with a tracking update and resolution.
+
+Thank you for your patience.
+
+Best regards"
+2025-11-15T10:42:49.274462,email_002,sales@prospect.com,"Interested in your enterprise plan",Sales,Normal,"Prospect company (500 employees) requesting enterprise pricing quote","Company size: 500 employees, Interest: enterprise plan","Hello,
+
+Thank you for your interest in our enterprise plan! I'd be happy to prepare a customized quote for your 500-employee organization.
+
+Could you please share:
+- Your specific feature requirements
+- Expected usage volume
+- Preferred start date
+
+I'll have a detailed proposal ready for you within 24 hours.
+
+Best regards"
+2025-11-15T10:42:49.777803,email_003,accounts@company.com,"Invoice payment confirmation",Billing,Normal,"Payment confirmation for invoice INV-2025-1234, amount $5,000","Invoice: INV-2025-1234, Amount: $5,000","Hello,
+
+Thank you for reaching out. The $299 charge corresponds to your monthly subscription for our Professional plan, which renewed on November 1st, 2025.
+
+I can send you a detailed invoice breakdown if needed. Please let me know if you have any questions.
+
+Best regards"
+2025-11-15T10:42:50.279782,email_004,team@internal.com,"Team meeting tomorrow at 2 PM",Internal,Low,"Reminder for weekly team meeting tomorrow at 2 PM","Time: Tomorrow 2 PM, Type: Weekly team meeting","Thanks for the reminder! I'll be there with my updates prepared.
+
+See you tomorrow at 2 PM."
+2025-11-15T10:42:50.782244,email_005,spam@malicious.com,"You won $1,000,000!!!",Spam,Low,"Spam email claiming lottery prize win","Amount: $1,000,000 (fraudulent)","[NO REPLY - SPAM DETECTED]"
+2025-11-15T10:42:51.284420,email_006,support@customer.com,"How do I reset my password?",Support,Normal,"User needs help resetting password, reset link not working","Issue: Password reset, Problem: Link not working","Hello,
+
+I'm sorry you're having trouble with the password reset. Let me help you:
+
+1. Please try using this direct reset link: [link]
+2. If that doesn't work, I can manually send you a temporary password
+
+Please let me know which option works best for you.
+
+Best regards"
+2025-11-15T10:42:51.787042,email_007,billing@client.com,"Question about recent charge",Billing,Normal,"Customer inquiry about $299 charge on credit card","Amount: $299, Type: Charge inquiry","Hello,
+
+Thank you for reaching out. The $299 charge corresponds to your monthly subscription for our Professional plan, which renewed on November 1st, 2025.
+
+I can send you a detailed invoice breakdown if needed. Please let me know if you have any questions.
+
+Best regards"
+2025-11-15T10:42:52.288405,email_008,leadgen@prospect.com,"Demo request for next week",Sales,Normal,"Prospect requesting product demo next week, interested in reporting features","Time: Next week Tuesday, Interest: Reporting features","Thank you for your email. We've received your message and will respond within 24 hours.
+
+Best regards"
